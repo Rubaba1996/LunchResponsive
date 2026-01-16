@@ -1,0 +1,1100 @@
+@font-face {
+    font-family: "Montserrat";
+    src: url(./fonts/Montserrat-VariableFont_wght.ttf);
+}
+@font-face {
+    font-family: "Raleway";
+    src: url(./fonts/Raleway-VariableFont_wght.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    overflow-x: hidden;
+}
+.navbar-list{
+    list-style-type: none;
+    text-transform: uppercase;
+    display: flex;
+    justify-content: center;
+    gap:30px;
+    padding-top: 15px;
+    padding-bottom: 25px;
+}
+.link1{
+    text-decoration: none;
+    color:#111111;
+    font-family: "Montserrat";
+    font-size: 16px;
+}
+#icon1{
+    display: none;
+}
+
+@media screen and (max-width:575px) {
+    li{
+        display: none;
+    }
+    #icon1{
+        display: block;
+        font-size: 25px;
+    }
+ 
+}
+@media screen and (min-width:575px) and (max-width:1006px) {
+    li{
+        display: none;
+    }
+    #icon1{
+        display: block;
+        font-size: 30px;
+    }
+ 
+}
+.second{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url(./img/foto1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.lunch-sale{
+    max-width: 500px;
+    margin-left: 50px;
+}
+
+.bake-sale{
+    width: 230px;
+    height: 200px;
+    background-color: #99e54d;
+    border-radius: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(13px);
+}
+.h2{
+    font-size: 60px;
+    font-family: "Montserrat";
+}
+.h6{
+    font-size:18px;
+    font-family: "Montserrat";
+   
+}
+.restaraunt{
+    color:white;
+    font-size: 18px;
+    font-family: "Montserrat";
+    padding-top: 15px;
+    text-transform: uppercase;
+}
+.h1{
+    color:white;
+    font-family: "Montserrat";
+    font-size: 60px;
+    padding-top: 15px;
+
+
+}
+.p1{
+    color:white;
+    font-family: "Raleway";
+    font-size: 18px;
+    padding-top: 15px;
+
+}
+.link2{
+    color:white;
+    text-decoration: none;
+    font-family: "Raleway";
+    font-size: 18px;
+    color:#99e54d;
+}
+.btn1{
+    color:white;
+    border:none;
+    background-color: #f1ae0e;
+    text-transform: uppercase;
+    font-size: 14px;
+    font-family: "Raleway";
+    padding: 18px 42px;
+    border-radius: 30px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+
+@media screen and (max-width:576px) {
+
+    .lunch-sale{
+     margin: 0 auto;   
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 20px;
+    }
+    
+.ingredient{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.h1{
+    font-size: 48px;
+}
+    
+}
+@media screen and (min-width:577px) and (max-width:768px)
+ {
+    .h1{
+    font-size: 52px;
+}
+    
+ }
+.menu-development{
+    width: 100%;
+    min-height: 50vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+    background-color: #1a1a1a;
+    padding-top: 30px;
+}
+.photo1{
+    width: 355px;
+    height: 340px;
+    background-image: url(./img/photo1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.photo2{
+    width: 355px;
+    height: 340px;
+    background-image: url(./img/photo2.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.photo3{
+    width: 355px;
+    height: 340px;
+    background-image: url(./img/photo3.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.menu{
+    color:white;
+    font-size: 18px;
+    font-family: "Montserrat";
+}
+@media screen and  (max-width:576px) {
+    .menu-development{
+        display: flex;
+        flex-direction: column;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .photo1,.photo2,.photo3{
+        width: 330px;
+        height: 200px;
+    }
+    
+}
+@media screen and (min-width:577px) and (max-width:767px) {
+    .menu-development{
+        display: flex;
+        flex-direction: column;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .photo1,.photo2,.photo3{
+        width: 470px;
+        height: 220px;
+    }
+}
+@media screen and (min-width:768px) and (max-width:991px) {
+    .menu-development{
+        display: flex;
+        flex-wrap: wrap;
+        align-content: first baseline;
+        padding-top: 30px;
+        padding-bottom: 30px;
+    }
+    .photo1,.photo2,.photo3{
+        width: 340px;
+        height: 250px;
+    }
+    .menu-development::after{
+        content: "";
+        width: 320px;  
+    }
+}
+.article-block{
+    width: 100%;
+    min-height: 65vh;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    padding-top: 40px;
+}
+.img1{
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 35px;
+}
+.article{
+    width: 560px;
+    height: 370px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end
+}
+.beef1 {
+font-size: 48px;
+color:white;
+font-family: "Montserrat";
+
+}
+.beef2{
+    font-size: 18px;
+    color:white;
+    font-family: "Montserrat";
+}
+.ginger{
+    font-size: 18px;
+    color:white;
+    font-family: "Raleway";
+    text-align: left;
+    text-transform: uppercase;
+    
+}
+.link3{
+    color:#f1ae0e;
+    text-decoration: none;
+    font-family: "Raleway";
+    font-size: 18px;
+}
+.p2{
+    color:white;
+    font-family: "Raleway";
+    font-size: 18px;
+}
+@media screen and (max-width:576px) {
+    .article-block{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 30px;
+    }
+    .article{
+        width: 100%;
+        max-width: 390px;
+    }
+    .beef1{
+        text-align: center;
+        font-size: 24px;
+    }
+    .beef2{
+        text-align: center;
+    }
+    .ginger{
+        text-align: center;
+        word-wrap: break-word;
+    }
+    .p2{
+       text-align: center;
+       padding-top: 10px;
+    }
+    .img1{
+        width: 350px;
+        height: 300px;
+
+    }
+}
+@media screen and (min-width:577px) and (max-width:767px) {
+
+    .article-block{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 30px;
+    }
+    .article{
+        width: 100%;
+        max-width: 490px;
+    }
+    .beef1{
+        text-align: center;
+    }
+    .beef2{
+        text-align: center;
+    }
+    .ginger{
+        text-align: center;
+        word-wrap: break-word;
+    }
+    .p2{
+       text-align: center;
+       padding-top: 10px;
+    }
+    .img1{
+        width: 370px;
+        height: 300px;
+
+    }
+}
+@media screen and (min-width:768px) and (max-width:991px) {
+
+     .article-block{
+        display: flex;
+        padding-bottom: 30px;
+    }
+    .img1{
+        width: 350px;
+        height: 390px;
+
+    }
+    .article{
+        width: 100%;
+        max-width: 380px;
+    }
+    .beef{
+        display: flex;
+        margin-top: 70px;
+        
+    }
+
+}
+.food-cards{
+    width: 100%;
+    min-height: 40vh;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    padding-top: 50px;
+}
+.pasta1{
+    width: 355px;
+    height: 380px;
+    background-image: url(./img/pasta.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.pasta2{
+    width: 355px;
+    height: 380px;
+    background-image: url(./img/salad2.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.pasta3{
+    width: 355px;
+    height: 380px;
+    background-image: url(./img/salad3.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+.svg1{
+    border-radius: 100%;
+    padding: 5px;
+}
+.svg2{
+    border-radius: 100%;
+    padding: 5px;
+    display: none;
+}
+.svg3{
+    border-radius: 100%;
+    padding: 5px;
+    display: none;
+}
+.svg4{
+    border-radius: 100%;
+    padding: 5px;
+}
+@media screen and (max-width:576px) {
+    .food-cards{
+      
+        padding-bottom: 25px;
+    }
+    .pasta1{
+        width: 320px;
+        height: 360px;
+    }
+    .pasta2,.pasta3{
+        display: none;
+    }
+    .svg2{
+        display: block;
+    }
+}
+@media screen and (min-width:577px) and (max-width:767px) {
+    .food-cards{
+       
+        padding-bottom: 25px;
+    }
+    .pasta1{
+        width: 500px;
+        height: 350px;
+    }
+    .pasta2,.pasta3{
+        display: none;
+    }
+    .svg2{
+        display: block;
+    }
+}
+@media screen and (min-width:768px) and (max-width:991px) {
+    .food-cards{
+        padding-bottom: 25px;
+    }
+    .pasta1,.pasta2{
+        width: 350px;
+        height: 350px;
+    }
+    .pasta3{
+        display: none;
+    }
+    .svg3{
+        display: block;
+    }
+    
+}
+
+.croissant-block{
+    width: 100%;
+    min-height: 65vh;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    padding-top: 40px;
+}
+.img2{
+    width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 35px;
+}
+.article1{
+    width: 560px;
+    height: 270px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.topping{
+    font-size: 18px;
+    color:white;
+    font-family: "Raleway";
+    text-align: left;
+    text-transform: uppercase;
+}
+.croissant1{
+    font-size: 48px;
+    color:white;
+    font-family: "Montserrat";
+}
+
+.croissant2{
+    font-size: 18px;
+    color:white;
+    font-family: "Montserrat";
+}
+
+@media screen and (max-width:576px) {
+    .croissant-block{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 30px;
+    }
+    .article1{
+        width: 100%;
+        max-width: 390px;
+    }
+    .croissant1{
+        text-align: center;
+        font-size: 24px;
+    }
+    .croissant2{
+        text-align: center;
+    }
+    .topping{
+        text-align: center;
+        word-wrap: break-word;
+    }
+    .p2{
+       text-align: center;
+       padding-top: 10px;
+    }
+    .img2{
+        width: 350px;
+        height: 300px;
+
+    }
+}
+
+@media screen and (min-width:577px) and (max-width:768px) {
+
+    .croissant-block{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 30px;
+    }
+    .article1{
+        width: 100%;
+        max-width: 490px;
+    }
+    .croissant1{
+        text-align: center;
+    }
+    .croissant2{
+        text-align: center;
+    }
+    .topping{
+        text-align: center;
+        word-wrap: break-word;
+    }
+    .p2{
+       text-align: center;
+       padding-top: 10px;
+    }
+    .img2{
+        width: 370px;
+        height: 300px;
+
+    }
+}
+
+@media screen and (min-width:769px) and (max-width:992px) {
+
+     .croissant-block{
+        display: flex;
+        padding-bottom: 30px;
+    }
+    .img2{
+        width: 350px;
+        height: 390px;
+
+    }
+    .article1{
+        width: 100%;
+        max-width: 380px;
+    }
+    .cro{
+        display: flex;
+        margin-top: 70px;
+        
+    }
+
+}
+
+.dishes-block{
+    width: 100%;
+    min-height: 70vh;
+    background-color: #1a1a1a;
+    padding-top: 60px;
+}
+.foods{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+.img3{
+    width: 520px;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 40px;
+}
+.menuview{
+    color:white;
+    text-align: center;
+    padding-top: 30px;
+    font-size: 48px;
+    font-family: "Montserrat";
+}
+.selectmenu{
+    text-align: center;
+    color: white;
+    padding-top: 40px;
+    padding-bottom: 60px;
+    font-size: 18px;
+    font-family: "Raleway";
+
+}
+.link4{
+    color:#f1ae0e;
+    text-decoration: none;
+    font-family: "Raleway";
+    font-size: 18px;
+}
+.more{
+    color:black;
+    padding: 20px 40px;
+    border: none;
+    background-color: #99e54d;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: "Raleway";
+    display: block;
+    margin: 20px auto;
+
+}
+.description{
+    text-align: center;
+    color:white;
+    font-size: 18px;
+    font-family: "Montserrat";
+    text-transform: uppercase;
+    padding-top: 20px;
+
+}
+@media screen and (max-width:576px) {
+    .foods{
+        display: flex;
+        flex-direction: column;
+    }
+    .img3{
+        max-width: 300px;
+        height: 250px;
+    }
+    .selectmenu{
+        line-height: 1.6;
+        width: 300px;
+        margin: 0 auto;
+    }
+    .menuview{
+        font-size: 24px;
+    }
+    
+}
+
+@media screen and (min-width:577px) and (max-width:768px) {
+    .foods{
+        display: flex;
+        flex-direction: column;
+    }
+    .img3{
+        max-width: 500px;
+        height: 420px;
+    }
+    .selectmenu{
+        line-height: 1.6;
+        width: 540px;
+        margin: 0 auto;
+    }
+    
+}
+
+@media screen and (min-width:769px) and (max-width:992px) {
+    .foods{
+        display: flex;
+        flex-direction: column;
+    }
+    .img3{
+        max-width: 620px;
+        height: 420px;
+    }
+    .selectmenu{
+        line-height: 1.6;
+        width: 600px;
+        margin: 0 auto;
+    }
+    
+}
+
+@media screen and (min-width:993px) and (max-width:1070px) {
+   .img3{
+        max-width: 460px;
+        height: 400px;
+    }
+    
+}
+@media screen and (min-width:1071px) {
+   .img3{
+        max-width: 550px;
+        height: 420px;
+    }
+    
+}
+.salads-menu{
+    width: 100%;
+    min-height: 65vh;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+
+}
+.article2{
+    width: 560px;
+    height: 370px;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end
+
+}
+.ceasar-salad{
+    font-size: 48px;
+    color:white;
+    font-family: "Montserrat";
+
+}
+.ceasar-salad1{
+    font-size: 18px;
+    color:white;
+    font-family: "Raleway";
+    text-align: left;
+    text-transform: uppercase;
+
+}
+.ceasar-salad2{
+    font-size: 18px;
+    color:white;
+    font-family: "Montserrat";
+
+}
+.img4{
+     width: 500px;
+    height: 500px;
+    object-fit: cover;
+    border-radius: 35px;
+
+}
+
+@media screen and (max-width:576px) {
+    .salads-menu{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 30px;
+    }
+    .article2{
+        width: 100%;
+        max-width: 390px;
+    }
+    .ceasar-salad{
+        text-align: center;
+        font-size: 24px;
+    }
+    .ceasar-salad1{
+        text-align: center;
+    }
+    .ceasar-salad2{
+        text-align: center;
+        word-wrap: break-word;
+    }
+    .p2{
+       text-align: center;
+       padding-top: 10px;
+    }
+    .img4{
+        width: 350px;
+        height: 300px;
+
+    }
+}
+@media screen and (min-width:577px) and (max-width:768px) {
+
+    .salads-menu{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-bottom: 30px;
+    }
+    .article2{
+        width: 100%;
+        max-width: 490px;
+    }
+    .ceasar-salad{
+        text-align: center;
+    }
+    .ceasar-salad1{
+        text-align: center;
+    }
+    .ceasar-salad2{
+        text-align: center;
+        word-wrap: break-word;
+    }
+    .p2{
+       text-align: center;
+       padding-top: 10px;
+    }
+    .img4{
+        width: 370px;
+        height: 300px;
+
+    }
+}
+@media screen and (min-width:769px) and (max-width:991px) {
+
+     .salads-menu{
+        display: flex;
+        padding-bottom: 30px;
+    }
+    .img4{
+        width: 350px;
+        height: 390px;
+
+    }
+    .article2{
+        width: 100%;
+        max-width: 380px;
+    }
+    .ceasar-salad{
+        display: flex;
+        margin-top: 70px;
+        
+    }
+
+}
+
+.third{
+    width: 100%;
+    background-image: url(./img/foto2.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+}
+
+.sale-lunch{
+    max-width: 800px;
+    margin-left: 50px;
+}
+
+
+.d2{
+    width: 230px;
+    height: 200px;
+    background-color: #99e54d;
+    border-radius: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transform: translateY(13px);
+
+}
+.email{
+    padding: 15px 100px;
+    border-radius: 20px;
+    border: none;
+}
+.submit{
+    padding: 15px 40px;
+    color:black;
+    background-color: #99e54d;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    font-family: "Raleway";
+
+}
+
+.keep{
+    color:white;
+    font-family: "Montserrat";
+    font-size: 60px;
+    padding-top: 15px;
+    padding-bottom: 40px;
+}
+.sample{
+    color:white;
+    font-size: 18px;
+    font-family: "Raleway";
+    padding-bottom: 40px;
+}
+
+@media screen and (max-width:576px) {
+    .sale-lunch{
+        margin-left: 0; 
+        margin-right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .input_submit{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .submit{
+        width: 100%;
+        max-width: 350px;
+        margin-top: 20px;
+    }
+    .keep{
+        font-size: 24px;
+        text-align: center;
+    }
+    .sample{
+        text-align: center;
+    }
+    .email{
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+@media screen and (min-width:577px) and (max-width:768px) {
+    .sale-lunch{
+        margin-left: 0; 
+        margin-right: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .input_submit{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .submit{
+        width: 100%;
+        max-width: 450px;
+        margin-top: 20px;
+    }
+    .keep{
+        font-size: 48px;
+        text-align: center;
+    }
+    .sample{
+        text-align: center;
+    }
+    .email{
+        width: 100%;
+        max-width: 450px;
+    }
+}
+
+.address-book{
+    width: 100%;
+    min-height: 60vh;
+    background-color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:40px;
+}
+.address{
+    color:white;
+    font-size: 18px;
+    font-family: "Raleway";
+    text-align: center;
+    padding-top: 15px;
+}
+.information{
+    color:white;
+    font-size: 18px;
+    font-family: "Montserrat";
+    padding-top: 15px;
+    text-align: center;
+    text-transform: uppercase;
+}
+.mail{
+    color:#f1ae0e;
+    font-size: 18px;
+    font-family: "Raleway";
+    text-align: center;
+    padding-top: 15px;
+
+}
+.final1{
+    display: block;
+    margin: 0 auto;
+}
+.final2{
+    padding-top: 30px;
+    display: block;
+    margin: 0 auto;
+}
+
+@media screen and (max-width:768px) {
+    .address-book{
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 40px;
+        padding-top: 30px;
+    }
+}
+
+
+@media screen and (min-width: 769px) and (max-width: 992px) {
+    .address-book{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px;
+        padding-bottom: 40px;
+        padding-top: 30px;
+    }
+
+    .final{
+        width: 320px;
+    }
+
+    .address-book::after{
+        content: "";
+        width: 320px;
+    }
+}
+
+    
+
+
